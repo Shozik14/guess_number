@@ -4,8 +4,8 @@ while True:
     a = int(input())
     if a > b:
         print('Загаданное число ментше')
-    if a < b:
+    elif a < b:
         print('Загаданное число больше')
-    if a == b:
+    elif  a == b:
         break
 print('Вы отгадали число')
